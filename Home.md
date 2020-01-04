@@ -1,1 +1,1 @@
-Welcome to the CODE wiki!
+위키 테스트 페이지
